@@ -6,8 +6,13 @@ This repository is a collection of rPPG methods. I will update it gradually, if 
 
 ## Updates
 
-- **2026-08-01**: Add ECCV 2026 and IJCV 2026 papers.
+| Date | Description |
+|:----:|:------------|
+| `2026-08-01` | Add ECCV 2026 and IJCV 2026 papers. |
 
+## Contents
+
+- [Updates](#updates)
 - [Awesome Papers](#awesome-papers)
   - [Survey](#survey)
   - [Traditional Methods](#traditional-methods)
