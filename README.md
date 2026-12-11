@@ -1,6 +1,6 @@
 # Awesome-rPPG
 
-> Last updated: 2026-08-01
+> Last updated: 2026-12-11
 
 This repository is a collection of rPPG methods. I will update it gradually, if you have any suggestions or questions, please feel free to contact me. If you know any other methods, please create a issue or pull request. If you find this repository helpful, please give me a star.
 
