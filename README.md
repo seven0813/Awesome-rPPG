@@ -1,6 +1,6 @@
 # Awesome-rPPG
 
-> Last updated: 2026-12-11
+> Last updated: 2026-12-12
 
 This repository is a collection of rPPG methods. I will update it gradually, if you have any suggestions or questions, please feel free to contact me. If you know any other methods, please create a issue or pull request. If you find this repository helpful, please give me a star.
 
@@ -8,6 +8,7 @@ This repository is a collection of rPPG methods. I will update it gradually, if 
 
 | Date | Description |
 |:----:|:------------|
+| `2026-12-12` | Add 32 papers (NeurIPS 2026, ECCV 2026, ACM MM 2025/2026, CVPRW 2026, IJCB 2026, ICMR 2026, IEEE TCSVT/TIFS, etc.) and redesign web UI. |
 | `2026-08-01` | Add ECCV 2026 and IJCV 2026 papers. |
 
 ## Contents
@@ -59,15 +60,27 @@ This repository is a collection of rPPG methods. I will update it gradually, if 
 |  Title  |   Publication  |  Code   |
 |:--------|:--------:|:--------:|
 |[**Passive heart-rate monitoring during smartphone use in everyday life**](https://www.nature.com/articles/s41586-026-10507-6)| Nature 2026 | -|
+|[**FacePhys: State of the Heart Learning**](https://arxiv.org/abs/2512.06275) (**FacePhys**)| NeurIPS 2026 | [github](https://github.com/FacePhys/FacePhys-Release)|
 |[**PhysNeXt: Next-Generation Dual-Branch Structured Attention Fusion Network for Remote Photoplethysmography Measurement**](http://arxiv.org/abs/2603.19752) (**PhysNeXt**)| CVPR 2026 | -|
 |[**PHASE-Net: Physics-Grounded Harmonic Attention System for Efficient Remote Photoplethysmography Measurement**](http://arxiv.org/abs/2509.24850) (**PHASE-Net**)| CVPR 2026 | [github](https://github.com/Alex036225/PhaseNet)|
 |[**FreqPhys: Repurposing Implicit Physiological Frequency Prior for Robust Remote Photoplethysmography**](http://arxiv.org/abs/2604.00534)| ECCV 2026 | -|
+|[**SHINE-PPG: Non-lambertian Intrinsic Decomposition for Illumination-Robust rPPG**](https://link.springer.com/10.1007/978-3-032-37271-0_7) (**SHINE-PPG**)| ECCV 2026 | -|
 |[**PhysVLM: Vision-Language Model for Generalizable Multitask Remote Physiological Measurement**](https://doi.org/10.1109/TIM.2026.3671908) (**PhysVLM**)| IEEE TIM 2026 | -|
+|[**PhysFlow: Frequency-Selective Flow Matching with Dual-Stream Expert Fusion for Remote Photoplethysmography**](https://dl.acm.org/doi/10.1145/3805622.3810868) (**PhysFlow**)| ACM ICMR 2026 | [github](https://github.com/reimu996/PhysFlow)|
+|[**CanonicalPhys: Pose-Robust Remote Photoplethysmography via Canonical-Space Priors**](https://arxiv.org/abs/2607.15995) (**CanonicalPhys**)| IJCB 2026 | [github](https://github.com/infraface/CanonicalPhys)|
+|[**PhysVR: Vision-Language Model Guided Interference-aware Temporal Feature Refinement for Remote Physiological Measurement**](https://arxiv.org/abs/2608.29663) (**PhysVR**)| arXiv 2026 | -|
+|[**PhysAgent: A Multi-Agent Framework for Reliable Remote Heart Rate Estimation**](https://arxiv.org/abs/2608.00066) (**PhysAgent**)| arXiv 2026 | -|
+|[**PhysFlow: Frequency Decoupled with Dual-Field Rectified Flow for Remote Photoplethysmography**](https://arxiv.org/abs/2606.23226) (**PhysFlow**)| arXiv 2026 | -|
+|[**StreamPPG: Low-Latency rPPG Estimation via Consistent Privileged Learning**](https://arxiv.org/abs/2606.23186) (**StreamPPG**)| arXiv 2026 | -|
 |[**RhythmGuassian: Repurposing Generalizable Gaussian Model For Remote Physiological Measurement**](https://openaccess.thecvf.com/content/ICCV2025/papers/Lu_RhythmGuassian_Repurposing_Generalizable_Gaussian_Model_For_Remote_Physiological_Measurement_ICCV_2025_paper.pdf) (**RhythmGuassian**)| ICCV 2025 | [github](https://github.com/LuPaoPao/RhythmGuassian)|
 |[**PhysDiff: Physiology-based Dynamicity Disentangled Diffusion Model for Remote Physiological Measurement**](https://ojs.aaai.org/index.php/AAAI/article/view/32704) (**PhysDiff**)| AAAI 2025 Oral | [github](https://github.com/VUT-HFUT/PhysDiff)|
+|[**PhysLight: Accurate rPPG Heart Rate Measurement with Adaptive Video Relighting**](https://ieeexplore.ieee.org/document/11209226/) (**PhysLight**)| IEEE ICME 2025 | -|
 |[**Memory-efficient Low-latency Remote Photoplethysmography through Temporal-Spatial State Space Duality**](http://arxiv.org/abs/2504.01774) (**ME-rPPG**)| arXiv 2025 | -|
 |[**Remote Photoplethysmography in Real-World and Extreme Lighting Scenarios**](http://arxiv.org/abs/2503.11465) | CVPR 2025 | -|
 |[**Efficient and Robust Multidimensional Attention in Remote Physiological Sensing through Target Signal Constrained Factorization**](http://arxiv.org/abs/2505.07013) (**MMRPhys**)| arXiv 2025 | -|
+|[**Implicit Neural Models to Extract Heart Rate from Video**](https://link.springer.com/10.1007/978-3-031-73010-8_10)| ECCV 2024 | [github](https://github.com/UCLA-VMG/FastImplicitPleth)|
+|[**MaskFusionNet: A Dual-Stream Fusion Model With Masked Pre-Training Mechanism for rPPG Measurement**](https://ieeexplore.ieee.org/document/10583917/) (**MaskFusionNet**)| IEEE TCSVT 2024 | -|
+|[**Channel-Wise Interactive Learning for Remote Heart Rate Estimation From Facial Video**](https://ieeexplore.ieee.org/document/10347237/)| IEEE TCSVT 2024 | -|
 |[**A machine learning-based approach for constructing remote photoplethysmogram signals from video cameras**](https://www.nature.com/articles/s43856-024-00519-6)| Communications Medicine 2024 | [github](https://github.com/rodrigo-castellano/ML_based_rPPG_construction)|
 |[**PhysMamba: Efficient Remote Physiological Measurement with SlowFast Temporal Difference Mamba**](http://arxiv.org/abs/2409.12031) (**PhysMamba**)| CCBR 2024 | [github](https://github.com/Chaoqi31/PhysMamba)|
 |[**RhythmMamba: Fast Remote Physiological Measurement with Arbitrary Length Videos**](http://arxiv.org/abs/2404.06483) (**RhythmMamba**)| arXiv 2024 | [github](https://github.com/zizheng-guo/RhythmMamba)|
@@ -86,6 +99,7 @@ This repository is a collection of rPPG methods. I will update it gradually, if 
 |[**Instantaneous Physiological Estimation Using Video Transformers**](https://link.springer.com/chapter/10.1007/978-3-031-14771-5_22) (**instantaneous_transformer**)| Springer 2023| [github](https://github.com/revanurambareesh/instantaneous_transformer)|
 |[**Augmentation of rPPG Benchmark Datasets: Learning to Remove and Embed rPPG Signals via Double Cycle Consistent Learning from Unpaired Facial Videos**](https://link.springer.com/chapter/10.1007/978-3-031-19787-1_21)(**RErPPGNet**) | ECCV 2022| [github](https://github.com/nthumplab/RErPPGNet) |
 |[**PhysFormer: Facial Video-based Physiological Measurement with Temporal Difference Transformer**](https://arxiv.org/pdf/2111.12082) (**PhysFormer**)| CVPR 2022| [github](https://github.com/ZitongYu/PhysFormer)|
+|[**The Benefit of Distraction: Denoising Camera-Based Physiological Measurements using Inverse Attention**](https://ieeexplore.ieee.org/document/9710374/)| ICCV 2021 | [github](https://github.com/ewanowara/benefitofdistraction)|
 |[**ETA-rPPGNet: Effective Time-Domain Attention Network for Remote Heart Rate Measurement**](https://ieeexplore.ieee.org/abstract/document/9353569) (**ETA-rPPGNet**)| IEEE TIM 2021| - |
 |[**Deep Super-Resolution Network for rPPG Information Recovery and Noncontact Heart Rate Estimation**](https://ieeexplore.ieee.org/document/9529062) | IEEE TIM 2021| - |
 |[**Visual heart rate estimation with convolutional neural network**](https://www.sciencedirect.com/science/article/pii/S2096579620301121) (**NAS-HR**)| VRIH 2021| [github](https://github.com/LuPaoPao/NAS-HR) |
@@ -115,12 +129,16 @@ This repository is a collection of rPPG methods. I will update it gradually, if 
 
 |  Title  |   Publication  |  Code   |
 |:--------|:--------:|:--------:|
-|[**Intervention-Based Self-Supervised Learning: A Causal Probe Paradigm for Remote Photoplethysmography**](http://arxiv.org/abs/2605.00882) (**Interv-rPPG**)| arXiv 2026 | -|
 |[**rPPG-VQA: A Video Quality Assessment Framework for Unsupervised rPPG Training**](http://arxiv.org/abs/2604.11156) (**rPPG-VQA**)| CVPR 2026 | [github](https://github.com/Tianyang-Dai/rPPG-VQA)|
+|[**Beyond Contact Sensors: Deep learning with Pseudo-Labeling for remote Photoplethysmography**](https://arxiv.org/abs/2609.10026)| arXiv 2026 | -|
+|[**Rhythm-Structured Predictive Learning for Remote Photoplethysmography**](https://arxiv.org/abs/2606.31736) (**RhythmJEPA**)| arXiv 2026 | [github](https://github.com/deconasser/RhythmJEPA)|
+|[**Intervention-Based Self-Supervised Learning: A Causal Probe Paradigm for Remote Photoplethysmography**](http://arxiv.org/abs/2605.00882) (**Interv-rPPG**)| arXiv 2026 | -|
 |[**Style-rPPG: Exploration and Analysis of Style Transfer in Unsupervised Remote Physiological Measurement**](https://doi.org/10.1016/j.eswa.2024.126310) (**Style-rPPG**)| ESWA 2025 | -|
 |[**Semi-rPPG: Semi-Supervised Remote Physiological Measurement with Curriculum Pseudo-Labeling**](http://arxiv.org/abs/2502.03855) (**Semi-rPPG**)| IEEE TIM 2025 | -|
 |[**rPPG-NDCL: Unsupervised Remote Physiological Measurement Via Noise-Disentangled Contrastive Learning**](https://doi.org/10.1109/ICIP55913.2025.11084290) (**rPPG-NDCL**)| ICIP 2025 | [github](https://github.com/Tianyang-Dai/rPPG-NDCL)|
+|[**Periodic-MAE: Periodic Video Masked Autoencoder for rPPG Estimation**](https://arxiv.org/abs/2506.21855) (**Periodic-MAE**)| arXiv 2025 | [github](https://github.com/ziiho08/Periodic-MAE)|
 |[**Contrast-Phys+: Unsupervised and Weakly-Supervised Video-Based Remote Physiological Measurement via Spatiotemporal Contrast**](https://doi.org/10.1109/TPAMI.2024.3367910) (**Contrast-Phys+**)| IEEE TPAMI 2024 | [github](https://github.com/zhaodongsun/contrast-phys)|
+|[**PhySU-Net: Long Temporal Context Transformer for rPPG with Self-Supervised Pre-training**](https://arxiv.org/abs/2402.11913) (**PhySU-Net**)| ICPR 2024 | [github](https://github.com/marukosan93/PhySU-Net)|
 |[**RS-rPPG: Robust Self-Supervised Learning for rPPG**](https://brosdocs.net/fg2024/013.pdf) (**RS-rPPG**)| IEEE FG 2024 | [github](https://github.com/marukosan93/RS-rPPG)|
 |[**SiNC+: Adaptive Camera-Based Vitals with Unsupervised Learning of Periodic Signals**](http://arxiv.org/abs/2404.13449) (**SiNC+**)| arXiv 2024 | -|
 |[**Self-Similarity Prior Distillation for Unsupervised Remote Physiological Measurement**](https://doi.org/10.1109/TMM.2024.3405720) (**SSPD**)| IEEE TMM 2024 | -|
@@ -139,9 +157,13 @@ This repository is a collection of rPPG methods. I will update it gradually, if 
 
 |  Title  |   Publication  |  Code   |
 |:--------|:--------:|:--------:|
+|[**Anchoring Physiological Invariance, Expanding Domain Plasticity: Prior-Stabilized Dynamic Adaptation for Continual rPPG Measurement**](https://github.com/HeZhongTian-xjtu/ApexPhys) (**ApexPhys**)| NeurIPS 2026 | [github](https://github.com/HeZhongTian-xjtu/ApexPhys)|
 |[**FLOW: Optimal Transport-Driven Feature Warping for Generalized Remote Physiological Measurement**](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_FLOW_Optimal_Transport-Driven_Feature_Warping_for_Generalized_Remote_Physiological_Measurement_CVPR_2026_paper.pdf) (**FLOW**)| CVPR 2026 | -|
 |[**Rethinking rPPG Supervision: Distribution and Temporal Relation Alignment for Domain Generalization**](https://openaccess.thecvf.com/content/CVPR2026W/SVC/papers/Qian_Rethinking_rPPG_Supervision_Distribution_and_Temporal_Relation_Alignment_for_Domain_CVPRW_2026_paper.pdf) | CVPRW 2026 | -|
 |[**Align the GAP: Prior-based Unified Multi-Task Remote Physiological Measurement Framework For Domain Generalization and Personalization**](http://arxiv.org/abs/2506.16160) (**GAP**)| IJCV 2026 | [github](https://github.com/WJULYW/GAP)|
+|[**To Remember, To Adapt, To Preempt: A Stable Continual Test-Time Adaptation Framework for Remote Physiological Measurement in Dynamic Domain Shifts**](https://arxiv.org/abs/2510.01282) (**PhysRAP**)| ACM MM 2025 | [github](https://github.com/xjtucsy/PhysRAP)|
+|[**Projection-based Robust Interpretable Signal Mixing for Remote Heart Rate Estimation**](https://arxiv.org/abs/2511.21903) (**PRISM**)| NeurIPS 2025 Workshop | -|
+|[**Not Only Consistency: Enhance Test-Time Adaptation with Spatio-temporal Inconsistency for Remote Physiological Measurement**](https://arxiv.org/abs/2507.07908) (**CiCi**)| arXiv 2025 | -|
 |[**Advancing Generalizable Remote Physiological Measurement through the Integration of Explicit and Implicit Prior Knowledge**](http://arxiv.org/abs/2403.06947) (**Greip**)| arXiv 2025 | [github](https://github.com/keke-nice/Greip)|
 |[**Generalizable Remote Physiological Measurement via Semantic-Sheltered Alignment and Plausible Style Randomization**](https://doi.org/10.1109/TIM.2024.3497058) (**DG-rPPG**)| IEEE TIM 2025 | [github](https://github.com/WJULYW/DG-rPPG)|
 |[**BeatFormer: Efficient Motion-Robust Remote Heart Rate Estimation through Unsupervised Spectral Zoomed Attention Filters**](https://openaccess.thecvf.com/content/ICCV2025W/CVPM/papers/Martinez_BeatFormer_Efficient_motion-robust_remote_heart_rate_estimation_through_unsupervised_spectral_ICCVW_2025_paper.pdf) (**BeatFormer**)| ICCVW 2025 | -|
@@ -151,6 +173,7 @@ This repository is a collection of rPPG methods. I will update it gradually, if 
 |[**SFDA-rPPG: Source-Free Domain Adaptive Remote Physiological Measurement with Spatio-Temporal Consistency**](http://arxiv.org/abs/2409.12040) (**SFDA-rPPG**)| arXiv 2024 | [github](https://github.com/XieYiping66/SFDA-rPPG)|
 |[**Hierarchical Style-Aware Domain Generalization for Remote Physiological Measurement**](https://doi.org/10.1109/JBHI.2023.3346057) (**HSRD**)| IEEE JBHI 2024 | -|
 |[**Resolve Domain Conflicts for Generalizable Remote Physiological Measurement**](https://dl.acm.org/doi/10.1145/3581783.3612265) (**DOHA-rPPG**)| ACM MM 2023| [github](https://github.com/swy666/rppg-doha) |
+|[**Neuron Structure Modeling for Generalizable Remote Physiological Measurement**](https://arxiv.org/abs/2303.05955) (**NEST**)| CVPR 2023 | [github](https://github.com/LuPaoPao/NEST)|
 |[**Domain Generalized RPPG Network: Disentangled Feature Learning with Domain Permutation and Domain Augmentation**](https://link.springer.com/10.1007/978-3-031-26284-5_3) (**DG-rPPGNet**)| ACCV 2022 | -|
 
 
@@ -158,6 +181,7 @@ This repository is a collection of rPPG methods. I will update it gradually, if 
 
 |  Title  |   Publication  |  Code   |
 |:--------|:--------:|:--------:|
+|[**PhysFVN: Illumination-Aware Visible-NIR Fusion for Remote Photoplethysmography via Vision-Language Model**](https://dl.acm.org/doi/10.1145/3767308.3835158) (**PhysFVN**)| ACM MM 2026 | -|
 |[**RPM-Distill: Physiology-guided Adaptive Cross-modal Distillation for Robust Remote Physiological Measurement**](http://arxiv.org/abs/2606.28089) (**RPM-Distill**)| ECCV 2026 | [github](https://github.com/WJULYW/RPM-Distill)|
 |[**PhysLLM: Harnessing Large Language Models for Cross-Modal Remote Physiological Sensing**](http://arxiv.org/abs/2505.03621) (**PhysLLM**)| ICLR 2026 | [github](https://github.com/Alex036225/PhysLLM)|
 |[**CardiacMamba: A Multimodal RGB-RF Fusion Framework with State Space Models for Remote Physiological Measurement**](http://arxiv.org/abs/2502.13624) (**CardiacMamba**)| IEEE TIM 2025 | [github](https://github.com/WuZheng42/CardiacMamba)|
@@ -200,16 +224,25 @@ This repository is a collection of rPPG methods. I will update it gradually, if 
 
 |  Title  |   Publication  |  Code   |
 |:--------|:--------:|:--------:|
+|[**Are Multimodal Agents Aware of Privacy? LoRA Adaptation for Authorized Physiological Sensing**](https://openreview.net/forum?id=gmg7t8b4s0)| NeurIPS 2026 Workshop | - |
+|[**Editing Physiological Signals in Videos Using Latent Representations**](https://arxiv.org/abs/2509.25348) (**PhysioLatent**)| CVPRW 2026 | [github](https://github.com/complight/PhysioLatent) |
 |[**Phys-EdiGAN: A privacy-preserving method for editing physiological signals in facial videos**](https://doi.org/10.1016/j.patcog.2025.111966) (**Phys-EdiGAN**)| Pattern Recognition 2026 | - |
+|[**rePPG: Relighting Photoplethysmography Signal to Video**](https://www.mdpi.com/2313-7673/11/4/230) (**rePPG**)| Biomimetics 2026 | - |
+|[**PulseDiff: Controllable rPPG Modulation in Facial Videos via Physiology-Guided Diffusion**](https://papers.ssrn.com/abstract=7344968) (**PulseDiff**)| SSRN 2026 | - |
+|[**Lighting is Unreliable: Adversarial Video Relighting Against rPPG Heart Rate Measurement**](https://ieeexplore.ieee.org/document/11075645/)| IEEE TIFS 2025 | - |
+|[**Hiding Your Signals: A Security Analysis of PPG-based Biometric Authentication**](https://arxiv.org/abs/2207.04434)| ESORICS 2023 | - |
 |[**De-identification of facial videos while preserving remote physiological utility**](https://papers.bmvc2023.org/0230.pdf) | BMVC 2023 | [github](https://github.com/marukosan93/De-id_rPPG) |
 |[**PulseEdit: Editing Physiological Signals in Facial Videos for Privacy Protection**](https://doi.org/10.1109/TIFS.2022.3142993) (**PulseEdit**)| IEEE TIFS 2022 | - |
 |[**Privacy-Phys: Facial Video-Based Physiological Modification for Privacy Protection**](https://doi.org/10.1109/LSP.2022.3185964) (**Privacy-Phys**)| IEEE SPL 2022 | - |
+|[**Eliminating Physiological Information from Facial Videos**](https://ieeexplore.ieee.org/document/7961722/)| IEEE FG 2017 | - |
 
 
 #### Benchmark
 
 |  Title  |   Publication  |  Code   |
 |:--------|:--------:|:--------:|
+|[**PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?**](https://arxiv.org/abs/2612.13820) (**PsyPhys-Bench**)| arXiv 2026 | [dataset](https://huggingface.co/datasets/FacePhys/PsyPhys-Bench)|
+|[**MVRD-Bench: Multi-View Learning and Benchmarking for Dynamic Remote Photoplethysmography under Occlusion**](https://arxiv.org/abs/2603.22826) (**MVRD-Bench**)| arXiv 2026 | -|
 |[**Evaluating RGB channels in remote photoplethysmography: a comparative study with contact-based PPG**](https://www.frontiersin.org/articles/10.3389/fphys.2023.1296277)| Frontiers in Physiology 2023 | - |
 |[**rPPG-Toolbox: Deep Remote PPG Toolbox**](https://arxiv.org/abs/2210.00716) (**rPPG-Toolbox**)| NeurIPS 2023 | [github](https://github.com/ubicomplab/rPPG-Toolbox)|
 |[**Remote Bio-Sensing: Open Source Benchmark Framework for Fair Evaluation of rPPG**](https://arxiv.org/abs/2307.12644) | arXiv 2023 | [github](https://github.com/remotebiosensing/rppg)|
