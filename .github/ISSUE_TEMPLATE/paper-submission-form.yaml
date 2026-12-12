@@ -1,24 +1,38 @@
 name: Paper Submission Form
-description: Use this form to submit a paper for this repository.
-title: "Paper Submission "
+description: Submit a new rPPG paper, benchmark, or dataset to Awesome-rPPG.
+title: "[Paper Submission] "
 labels: ["paper-submission"]
-assignees: ['qqizhao']
+assignees: ["seven0813"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing to **Awesome-rPPG**! Please fill out the details below so we can review and add your submission to `README.md`.
+
   - type: input
     id: paper-title
     attributes:
       label: Paper Title
-      description: Enter the title of your paper.
-      placeholder: "Your paper title here"
+      description: Enter the full title of the paper.
+      placeholder: "e.g., PhysFormer: Facial Video-based Physiological Measurement with Temporal Difference Transformer"
     validations:
       required: true
 
   - type: input
+    id: method-name
+    attributes:
+      label: Method / Dataset Short Name (Optional)
+      description: If the paper introduces a named method, toolbox, or dataset, provide its short name or acronym.
+      placeholder: "e.g., PhysFormer, RhythmMamba, PhysDrive"
+    validations:
+      required: false
+
+  - type: input
     id: publication-venue
     attributes:
-      label: Publication
-      description: "Please specify where your paper is published."
-      placeholder: "arXiv 2024"
+      label: Publication Venue & Year
+      description: Specify the published conference/journal and year (or `arXiv YYYY` for preprints). Mention `Oral` / `Highlight` / `Spotlight` if applicable.
+      placeholder: "e.g., CVPR 2026, IEEE TPAMI 2025, arXiv 2026"
     validations:
       required: true
 
@@ -26,57 +40,53 @@ body:
     id: paper-link
     attributes:
       label: Paper Link
-      description: Provide an arXiv link or publication link for your paper.
-      placeholder: "http(s)://"
+      description: Provide the official publication URL (CVF, IEEE Xplore, ACM DL, Springer, Nature, OpenReview) or arXiv link.
+      placeholder: "https://arxiv.org/abs/..."
     validations:
       required: true
 
   - type: dropdown
-    id: main-category
+    id: category
     attributes:
-      label: Main Method Category
-      description: Select the main method category of your paper.
+      label: Category
+      description: Select the section in README.md that best matches this submission.
       options:
         - Survey
         - Traditional Methods
         - Supervised Learning
-        - Unsupervised Learning
-        - Other Methods
-        - Benchmark
-        - Dataset
+        - Self-Supervised Learning
+        - DG/DA/TTA
+        - Multimodal
+        - Other - Miscellaneous
+        - Other - Data Synthesis
+        - Other - Privacy Protection
+        - Other - Benchmark
+        - Other - Dataset
     validations:
       required: true
-
-  - type: dropdown
-    id: supervised-learning-specifics
-    attributes:
-      label: Supervised Learning Specifics (Optional)
-      description: "If you select 'Training-Based', please select a more specific category. If you prefer not to specify, it's okay; we will classify it for you."
-      options:
-        - 2D CNN
-        - 3D CNN
-        - RNN
-        - GAN
-        - Transformer
-    validations:
-      required: false
-
 
   - type: input
-    id: github-link
+    id: code-link
     attributes:
-      label: Github Repository Link (Optional)
-      description: "If there is a github repository for your paper, please provide the link here."
-      placeholder: "https://github.com/qqizhao/Awesome-rPPG-Method-List"
+      label: Code / Dataset Link (Optional)
+      description: Provide the official GitHub repository, project page, or dataset download URL if publicly available.
+      placeholder: "https://github.com/username/repository"
     validations:
-      required: true
-
+      required: false
 
   - type: textarea
     id: additional-information
     attributes:
       label: Additional Information (Optional)
-      description: "If there is anything else you'd like to add or specify about your submission, please do so here."
-      placeholder: "Any other details or context for your paper submission."
+      description: Any extra context, notes, or correction requests (e.g., updating an existing arXiv entry to a published venue).
+      placeholder: "Optional notes or context..."
     validations:
       required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have checked that this paper is not already listed in README.md.
+          required: true
